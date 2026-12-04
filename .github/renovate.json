@@ -6,7 +6,8 @@
   ],
   "packageRules": [
     {
-      "description": "Auto-merge minor and patch updates for i18n dep repos",
+      "description": "Auto-merge minor and patch updates for i18n dep repos, grouped in one PR: every PKGBUILD bump edits the same lines and each merge's release commit stales the other open PRs",
+      "groupName": "i18n repos",
       "matchDatasources": ["github-tags"],
       "matchPackageNames": ["/^zextras\\/carbonio-.*-i18n$/"],
       "matchUpdateTypes": ["minor", "patch"],
