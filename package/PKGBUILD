@@ -1,6 +1,6 @@
 pkgname="carbonio-webui-i18n"
 epoch=1
-pkgver="1.0.64"
+pkgver="1.0.65"
 pkgrel="17"
 pkgdesc="Localization resources needed by Carbonio WebUI components"
 maintainer="Zextras <packages@zextras.com>"
