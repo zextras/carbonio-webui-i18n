@@ -1,3 +1,5 @@
+## [1.0.72](https://github.com/zextras/carbonio-webui-i18n/compare/v1.0.71...v1.0.72) (2026-12-15)
+
 ## [1.0.71](https://github.com/zextras/carbonio-webui-i18n/compare/v1.0.70...v1.0.71) (2026-12-15)
 
 ## [1.0.70](https://github.com/zextras/carbonio-webui-i18n/compare/v1.0.69...v1.0.70) (2026-12-15)
